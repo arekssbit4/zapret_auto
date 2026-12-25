@@ -61,7 +61,13 @@
   - блокировку или ограничение доступа со стороны провайдера, сайтов и сервисов;
   - любые последствия для аккаунтов (YouTube, Discord и др.);
   - потерю данных, упущенную выгоду и любые прямые или косвенные убытки;
-  - соблюдение законов твоей страны: в некоторых странах обход блокировок может быть незаконным. Скрипт не побуждает нарушать закон и не даёт юридических консультаций — проверяй законодательство сам.
+  - соблюдение законов твоей страны (подробнее ниже): в некоторых странах, в том числе в РФ, обход блокировок и связанные с ним действия могут быть ограничены законом. Скрипт не побуждает нарушать закон и не даёт юридических консультаций — проверяй законодательство сам.
+- **Отсылки к законодательству РФ (справочно, не юридическая консультация):**
+  - ограничение оператором связи доступа к ресурсам — ФЗ от 27.07.2006 № 149-ФЗ «Об информации, информационных технологиях и о защите информации» (ст. 15.1–15.4, Единый реестр запрещённой информации) и ФЗ от 07.07.2003 № 126-ФЗ «О связи» (ст. 64);
+  - «суверенный интернет» / централизованное управление сетью — ФЗ от 01.05.2019 № 90-ФЗ;
+  - реклама средств обхода блокировок и VPN запрещена — ст. 7 ФЗ «О рекламе» (поправки 2024 года), ответственность — ч. 18 ст. 14.3 КоАП РФ (введена ФЗ от 31.07.2025 № 281-ФЗ, с 01.09.2025);
+  - иные последствия — по нормам КоАП РФ и УК РФ в зависимости от обстоятельств (в т.ч. гл. 13 КоАП РФ, гл. 28 УК РФ);
+  - редакции законов меняются, точные формулировки и применимость к твоей ситуации проверяй в актуальных официальных источниках.
 - Автор **не несёт никакой ответственности** за любые прямые или косвенные последствия использования этих файлов. Не согласен — не запускай.
 - Скрипт меняет системные настройки (служба, автозапуск, реестр) — делай это осознанно и на свой страх и риск.
 
@@ -139,7 +145,13 @@
   - blocking or throttling by your ISP, websites and services;
   - any consequences for your accounts (YouTube, Discord, etc.);
   - data loss, lost profit and any direct or indirect damages;
-  - compliance with the laws of your country: bypassing blocks may be illegal in some jurisdictions. The script does not encourage breaking the law and gives no legal advice — check your local law yourself.
+  - compliance with the laws of your country (see below): in some countries, including Russia, bypassing blocks and related actions may be restricted by law. The script does not encourage breaking the law and gives no legal advice — check your local law yourself.
+- **References to Russian legislation (for information only, not legal advice):**
+  - ISP-level blocking of resources — Federal Law No. 149-FZ of 27.07.2006 "On Information, Information Technologies and Information Protection" (Art. 15.1–15.4, Unified Register of Prohibited Information) and Federal Law No. 126-FZ of 07.07.2003 "On Communications" (Art. 64);
+  - "sovereign internet" / centralised network control — Federal Law No. 90-FZ of 01.05.2019;
+  - advertising of VPNs and block-bypass tools is prohibited — Art. 7 of the Federal Law "On Advertising" (2024 amendments), liability under Part 18 of Art. 14.3 of the Administrative Offences Code (introduced by Federal Law No. 281-FZ of 31.07.2025, effective 01.09.2025);
+  - other consequences — under the Administrative Offences Code and the Criminal Code of the Russian Federation depending on circumstances (incl. Chapter 13 of the Administrative Offences Code, Chapter 28 of the Criminal Code);
+  - laws change; verify exact wording and applicability to your situation in current official sources.
 - The author **bears no liability whatsoever** for any direct or indirect consequences of using these files. If you do not agree — do not run it.
 - The script modifies system settings (service, auto-start, registry) — do that consciously and at your own risk.
 
