@@ -54,6 +54,7 @@
 ### Отказ от ответственности
 
 - Скрипт предоставляется **«как есть» (AS IS)**, без каких-либо гарантий, явных или подразумеваемых.
+- Автор репозитория **не рекламирует обход блокировок, не призывает к нему и не продвигает его** — напротив, автор против обхода блокировок. Файлы опубликованы как техническая автоматизация установки стороннего ПО и не являются рекламой, пропагандой или призывом к каким-либо действиям.
 - Автор этого репозитория **не является автором zapret, WinDivert и zapret-discord-youtube** и никак с ними не связан. Zapret — стороннее ПО, все права принадлежат его авторам; скачивая его, ты принимаешь его условия использования.
 - **Запуская скрипт, ты принимаешь на себя все риски и всю ответственность**, включая, но не ограничиваясь:
   - возможные сбои сети, интернета, драйверов, антивируса или самой Windows;
@@ -138,6 +139,7 @@
 ### Disclaimer
 
 - The script is provided **"as is"**, without any warranties, express or implied.
+- The repository author **does not advertise, promote or encourage bypassing blocks** — on the contrary, the author is against bypassing blocks. The files are published as technical automation for installing third-party software and are not advertising, propaganda or a call to any action.
 - The author of this repository is **not the author of zapret, WinDivert or zapret-discord-youtube** and is not affiliated with them. Zapret is third-party software; all rights belong to its authors, and by downloading it you accept its terms of use.
 - **By running the script you accept all risks and all responsibility**, including but not limited to:
   - possible failures of network, internet, drivers, antivirus or Windows itself;
